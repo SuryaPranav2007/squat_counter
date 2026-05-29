@@ -1,0 +1,6 @@
+squat_env/
+*.pt
+*.task
+__pycache__/
+*.pyc
+.vscode/
